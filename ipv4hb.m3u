@@ -1,0 +1,183 @@
+#EXTM3U x-tvg-url="http://192.168.0.2:55678/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视频道" tvg-name="CCTV1综合" tvg-logo="http://192.168.0.2:50080/logo/CCTV1.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV1综合
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN111128BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视频道" tvg-name="CCTV2财经" tvg-logo="http://192.168.0.2:50080/logo/CCTV2.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV2财经
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000036BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视频道" tvg-name="CCTV3综艺" tvg-logo="http://192.168.0.2:50080/logo/CCTV3.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV3综艺
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638727c125355/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV4" group-title="央视频道" tvg-name="CCTV4中文国际" tvg-logo="http://192.168.0.2:50080/logo/CCTV4.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV4中文国际
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000037BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视频道" tvg-name="CCTV5体育" tvg-logo="http://192.168.0.2:50080/logo/CCTV5.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV5体育
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638727e617ca0/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV5+" group-title="央视频道" tvg-name="CCTV5+体育赛事" tvg-logo="http://192.168.0.2:50080/logo/CCTV5+.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV5+体育赛事
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63872908d48f9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视频道" tvg-name="CCTV6电影" tvg-logo="http://192.168.0.2:50080/logo/CCTV6.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV6电影
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638728804b1f9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV7" group-title="央视频道" tvg-name="CCTV7国防军事" tvg-logo="http://192.168.0.2:50080/logo/CCTV7.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV7国防军事
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000038BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视频道" tvg-name="CCTV8电视剧" tvg-logo="http://192.168.0.2:50080/logo/CCTV8.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV8电视剧
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638728970aa82/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV9" group-title="央视频道" tvg-name="CCTV9纪录" tvg-logo="http://192.168.0.2:50080/logo/CCTV9.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV9纪录
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000039BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视频道" tvg-name="CCTV10科教" tvg-logo="http://192.168.0.2:50080/logo/CCTV10.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV10科教
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3949784BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视频道" tvg-name="CCTV11戏曲" tvg-logo="http://192.168.0.2:50080/logo/CCTV11.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV11戏曲
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000053BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV12" group-title="央视频道" tvg-name="CCTV12社会与法" tvg-logo="http://192.168.0.2:50080/logo/CCTV12.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV12社会与法
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000040BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视频道" tvg-name="CCTV13新闻" tvg-logo="http://192.168.0.2:50080/logo/CCTV13.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV13新闻
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000054BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视频道" tvg-name="CCTV14少儿" tvg-logo="http://192.168.0.2:50080/logo/CCTV14.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV14少儿
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3949788BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视频道" tvg-name="CCTV15音乐" tvg-logo="http://192.168.0.2:50080/logo/CCTV15.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV15音乐
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000055BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="CCTV17" group-title="央视频道" tvg-name="CCTV17农业农村" tvg-logo="http://192.168.0.2:50080/logo/CCTV17.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV17农业农村
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638728afa13b4/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="北京卫视" group-title="卫视频道" tvg-name="北京卫视" tvg-logo="http://192.168.0.2:50080/logo/beijing.png" epg-url="http://192.168.0.2:55678/t.xml.gz",北京卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN181361BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视频道" tvg-name="东方卫视" tvg-logo="http://192.168.0.2:50080/logo/dongfang.png" epg-url="http://192.168.0.2:55678/t.xml.gz",东方卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN111131BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="江苏卫视" group-title="卫视频道" tvg-name="江苏卫视" tvg-logo="http://192.168.0.2:50080/logo/jiangsu.png" epg-url="http://192.168.0.2:55678/t.xml.gz",江苏卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN111129BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="浙江卫视" group-title="卫视频道" tvg-name="浙江卫视" tvg-logo="http://192.168.0.2:50080/logo/zhejiang.png" epg-url="http://192.168.0.2:55678/t.xml.gz",浙江卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN111130BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="湖南卫视" group-title="卫视频道" tvg-name="湖南卫视" tvg-logo="http://192.168.0.2:50080/logo/hunan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN181358BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="湖北卫视" group-title="卫视频道" tvg-name="湖北卫视" tvg-logo="http://192.168.0.2:50080/logo/hubei.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN911989BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="广东卫视" group-title="卫视频道" tvg-name="广东卫视" tvg-logo="http://192.168.0.2:50080/logo/guangdong.png" epg-url="http://192.168.0.2:55678/t.xml.gz",广东卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN181359BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="广西卫视" group-title="卫视频道" tvg-name="广西卫视" tvg-logo="http://192.168.0.2:50080/logo/guangxi.png" epg-url="http://192.168.0.2:55678/t.xml.gz",广西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000045BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视频道" tvg-name="黑龙江卫视" tvg-logo="http://192.168.0.2:50080/logo/heilongjiang.png" epg-url="http://192.168.0.2:55678/t.xml.gz",黑龙江卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN181356BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="海南卫视" group-title="卫视频道" tvg-name="海南卫视" tvg-logo="http://192.168.0.2:50080/logo/hainan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",海南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4252684BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="重庆卫视" group-title="卫视频道" tvg-name="重庆卫视" tvg-logo="http://192.168.0.2:50080/logo/chongqing.png" epg-url="http://192.168.0.2:55678/t.xml.gz",重庆卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3840707BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="深圳卫视" group-title="卫视频道" tvg-name="深圳卫视" tvg-logo="http://192.168.0.2:50080/logo/shenzhen.png" epg-url="http://192.168.0.2:55678/t.xml.gz",深圳卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN181362BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="四川卫视" group-title="卫视频道" tvg-name="四川卫视" tvg-logo="http://192.168.0.2:50080/logo/sichuan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",四川卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3840706BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视频道" tvg-name="河南卫视" tvg-logo="http://192.168.0.2:50080/logo/henan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",河南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000044BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视频道" tvg-name="东南卫视" tvg-logo="http://192.168.0.2:50080/logo/dongnan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",东南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3540417BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="贵州卫视" group-title="卫视频道" tvg-name="贵州卫视" tvg-logo="http://192.168.0.2:50080/logo/guizhou.png" epg-url="http://192.168.0.2:55678/t.xml.gz",贵州卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4252663BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="江西卫视" group-title="卫视频道" tvg-name="江西卫视" tvg-logo="http://192.168.0.2:50080/logo/jiangxi.png" epg-url="http://192.168.0.2:55678/t.xml.gz",江西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3468921BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="辽宁卫视" group-title="卫视频道" tvg-name="辽宁卫视" tvg-logo="http://192.168.0.2:50080/logo/liaoning.png" epg-url="http://192.168.0.2:55678/t.xml.gz",辽宁卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3450001BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="安徽卫视" group-title="卫视频道" tvg-name="安徽卫视" tvg-logo="http://192.168.0.2:50080/logo/anhui.png" epg-url="http://192.168.0.2:55678/t.xml.gz",安徽卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3540416BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="河北卫视" group-title="卫视频道" tvg-name="河北卫视" tvg-logo="http://192.168.0.2:50080/logo/hebei.png" epg-url="http://192.168.0.2:55678/t.xml.gz",河北卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN100000002BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="山东卫视" group-title="卫视频道" tvg-name="山东卫视" tvg-logo="http://192.168.0.2:50080/logo/shandong.png" epg-url="http://192.168.0.2:55678/t.xml.gz",山东卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN911992BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="天津卫视" group-title="卫视频道" tvg-name="天津卫视" tvg-logo="http://192.168.0.2:50080/logo/tianjin.png" epg-url="http://192.168.0.2:55678/t.xml.gz",天津卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3450000BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="吉林卫视" group-title="卫视频道" tvg-name="吉林卫视" tvg-logo="http://192.168.0.2:50080/logo/jilin.png" epg-url="http://192.168.0.2:55678/t.xml.gz",吉林卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000046BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="陕西卫视" group-title="卫视频道" tvg-name="陕西卫视" tvg-logo="http://192.168.0.2:50080/logo/shanxi.png" epg-url="http://192.168.0.2:55678/t.xml.gz",陕西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000056BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="甘肃卫视" group-title="卫视频道" tvg-name="甘肃卫视" tvg-logo="http://192.168.0.2:50080/logo/gansu.png" epg-url="http://192.168.0.2:55678/t.xml.gz",甘肃卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000067BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="宁夏卫视" group-title="卫视频道" tvg-name="宁夏卫视" tvg-logo="http://192.168.0.2:50080/logo/ningxia.png" epg-url="http://192.168.0.2:55678/t.xml.gz",宁夏卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN160782BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视频道" tvg-name="内蒙古卫视" tvg-logo="http://192.168.0.2:50080/logo/neimenggu.png" epg-url="http://192.168.0.2:55678/t.xml.gz",内蒙古卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN79469BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="云南卫视" group-title="卫视频道" tvg-name="云南卫视" tvg-logo="http://192.168.0.2:50080/logo/yunnan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",云南卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN5000043BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="山西卫视" group-title="卫视频道" tvg-name="山西卫视" tvg-logo="http://192.168.0.2:50080/logo/shanxi_.png" epg-url="http://192.168.0.2:55678/t.xml.gz",山西卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN1344BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="青海卫视" group-title="卫视频道" tvg-name="青海卫视" tvg-logo="http://192.168.0.2:50080/logo/qinghai.png" epg-url="http://192.168.0.2:55678/t.xml.gz",青海卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN67026BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="西藏卫视" group-title="卫视频道" tvg-name="西藏卫视" tvg-logo="http://192.168.0.2:50080/logo/xizang.png" epg-url="http://192.168.0.2:55678/t.xml.gz",西藏卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN77574BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="新疆卫视" group-title="卫视频道" tvg-name="新疆卫视" tvg-logo="http://192.168.0.2:50080/logo/xinjiang.png" epg-url="http://192.168.0.2:55678/t.xml.gz",新疆卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN126387BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视频道" tvg-name="三沙卫视" tvg-logo="http://192.168.0.2:50080/logo/sansha.png" epg-url="http://192.168.0.2:55678/t.xml.gz",三沙卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807b743da75/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="兵团卫视" group-title="卫视频道" tvg-name="兵团卫视" tvg-logo="http://192.168.0.2:50080/logo/bingtuan.png" epg-url="http://192.168.0.2:55678/t.xml.gz",兵团卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN126389BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="厦门卫视" group-title="卫视频道" tvg-name="厦门卫视" tvg-logo="http://192.168.0.2:50080/logo/xiamen.png" epg-url="http://192.168.0.2:55678/t.xml.gz",厦门卫视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN484994BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北公共" tvg-logo="https://livecdn.zbds.org/logo/湖北公共.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北公共
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380726d0ee3b/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北垄上" tvg-logo="https://livecdn.zbds.org/logo/湖北垄上.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北垄上
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072463c333/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北影视_" tvg-logo="https://livecdn.zbds.org/logo/湖北影视_.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北影视_
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380728abccd2/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北教育" tvg-logo="https://livecdn.zbds.org/logo/湖北教育.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北教育
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072a6cbbf6/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北生活" tvg-logo="https://livecdn.zbds.org/logo/湖北生活.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北生活
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072c62e405/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北经视" tvg-logo="https://livecdn.zbds.org/logo/湖北经视.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北经视
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807203543e3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="湖北频道" tvg-name="湖北综合" tvg-logo="https://livecdn.zbds.org/logo/湖北综合.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖北综合
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638072216f7da/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="北京卡酷少儿" tvg-logo="https://livecdn.zbds.org/logo/北京卡酷少儿.png" epg-url="http://192.168.0.2:55678/t.xml.gz",北京卡酷少儿
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN164297BESTVSMGSMG9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="湖南金鹰卡通" tvg-logo="https://livecdn.zbds.org/logo/湖南金鹰卡通.png" epg-url="http://192.168.0.2:55678/t.xml.gz",湖南金鹰卡通
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000057BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="快乐垂钓" tvg-logo="https://livecdn.zbds.org/logo/快乐垂钓.png" epg-url="http://192.168.0.2:55678/t.xml.gz",快乐垂钓
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638729b6002c4/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="茶频道" tvg-logo="https://livecdn.zbds.org/logo/茶频道.png" epg-url="http://192.168.0.2:55678/t.xml.gz",茶频道
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638729d8aca53/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="梨园" tvg-logo="https://livecdn.zbds.org/logo/梨园.png" epg-url="http://192.168.0.2:55678/t.xml.gz",梨园
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380788ba7bed/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="文物宝库" tvg-logo="https://livecdn.zbds.org/logo/文物宝库.png" epg-url="http://192.168.0.2:55678/t.xml.gz",文物宝库
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078a346161/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="武术世界" tvg-logo="https://livecdn.zbds.org/logo/武术世界.png" epg-url="http://192.168.0.2:55678/t.xml.gz",武术世界
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078be5d654/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CHC动作电影" tvg-logo="https://livecdn.zbds.org/logo/CHC动作电影.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CHC动作电影
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380763222d00/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CHC家庭影院" tvg-logo="https://livecdn.zbds.org/logo/CHC家庭影院.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CHC家庭影院
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807601b19dd/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CHC影迷电影" tvg-logo="https://livecdn.zbds.org/logo/CHC影迷电影.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CHC影迷电影
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380764b172c9/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="欢笑剧场" tvg-logo="https://livecdn.zbds.org/logo/欢笑剧场.png" epg-url="http://192.168.0.2:55678/t.xml.gz",欢笑剧场
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6000048BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="金鹰纪实" tvg-logo="https://livecdn.zbds.org/logo/金鹰纪实.png" epg-url="http://192.168.0.2:55678/t.xml.gz",金鹰纪实
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN4766929BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV-4K" tvg-logo="https://livecdn.zbds.org/logo/CCTV-4K.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV-4K
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6604ddd5cf779/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV风云音乐" tvg-logo="https://livecdn.zbds.org/logo/CCTV风云音乐.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV风云音乐
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807810519fb/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV风云足球" tvg-logo="https://livecdn.zbds.org/logo/CCTV风云足球.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV风云足球
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077160c04a/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV央视台球" tvg-logo="https://livecdn.zbds.org/logo/CCTV央视台球.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV央视台球
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380775932cff/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV高尔夫网球_" tvg-logo="https://livecdn.zbds.org/logo/CCTV高尔夫网球_.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV高尔夫网球_
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807743b61bb/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV兵器科技" tvg-logo="https://livecdn.zbds.org/logo/CCTV兵器科技.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV兵器科技
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077907bdcd/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV女性时尚" tvg-logo="https://livecdn.zbds.org/logo/CCTV女性时尚.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV女性时尚
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078715ba68/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV电视指南" tvg-logo="https://livecdn.zbds.org/logo/CCTV电视指南.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV电视指南
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078586a829/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV世界地理" tvg-logo="https://livecdn.zbds.org/logo/CCTV世界地理.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV世界地理
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077a61f4f3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV怀旧剧场" tvg-logo="https://livecdn.zbds.org/logo/CCTV怀旧剧场.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV怀旧剧场
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6380783f9a29a/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CCTV第一剧场" tvg-logo="https://livecdn.zbds.org/logo/CCTV第一剧场.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CCTV第一剧场
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638077f5ca035/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="中国教育1" tvg-logo="https://livecdn.zbds.org/logo/中国教育1.png" epg-url="http://192.168.0.2:55678/t.xml.gz",中国教育1
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN3138605BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="中国教育2" tvg-logo="https://livecdn.zbds.org/logo/中国教育2.png" epg-url="http://192.168.0.2:55678/t.xml.gz",中国教育2
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN79471BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="中国教育4" tvg-logo="https://livecdn.zbds.org/logo/中国教育4.png" epg-url="http://192.168.0.2:55678/t.xml.gz",中国教育4
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN6876519BESTVSMGSMG/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN" tvg-logo="https://livecdn.zbds.org/logo/CGTN.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806f4f64099/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN阿拉伯语" tvg-logo="https://livecdn.zbds.org/logo/CGTN阿拉伯语.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN阿拉伯语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071b0e6a2c/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN记录" tvg-logo="https://livecdn.zbds.org/logo/CGTN记录.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN记录
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63a15d0ee63f3/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN俄语" tvg-logo="https://livecdn.zbds.org/logo/CGTN俄语.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN俄语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638071d299009/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN法语" tvg-logo="https://livecdn.zbds.org/logo/CGTN法语.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN法语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806fb631afe/index.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-id="" group-title="数字频道" tvg-name="CGTN西班牙语" tvg-logo="https://livecdn.zbds.org/logo/CGTN西班牙语.png" epg-url="http://192.168.0.2:55678/t.xml.gz",CGTN西班牙语
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63806f81c8eb5/index.m3u8?m3u8_level=2
